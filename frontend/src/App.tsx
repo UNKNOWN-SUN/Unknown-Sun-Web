@@ -25,7 +25,10 @@ function App() {
           <a href="index.html">UNKNOWN-SUN</a>
         </div>
         <div className="header-links">
+          <a href="index.html">Home</a>
           <a href="cart.html">Cart</a>
+          <a href="orders.html">Orders</a>
+          <a href="payment.html">Payment</a>
           <a href="signin.html">Sign In</a>
         </div>
       </header>
@@ -50,6 +53,7 @@ function App() {
           </aside>
           <main>
             <div className="content">
+              <Home />
               <ul className="products">
                 <li>
                   <div className="product">

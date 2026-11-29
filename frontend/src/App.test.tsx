@@ -16,10 +16,26 @@ describe('The main app', () => {
     expect(screen.getByRole('link', { name: 'Shirts' })).toBeInTheDocument();
   });
 
+  it('should render the Orders link', () => {
+    render(<App />);
+    expect(screen.getByRole('link', { name: 'Orders' })).toBeInTheDocument();
+  });
+
+  it('should render the Payment link', () => {
+    render(<App />);
+    expect(screen.getByRole('link', { name: 'Payment' })).toBeInTheDocument();
+  });
+
+  it('should render the Home link and heading', () => {
+    render(<App />);
+    expect(screen.getByRole('link', { name: 'Home' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Home', level: 2 })).toBeInTheDocument();
+  });
+
   it('should render the shopping categories heading', () => {
     render(<App />);
     expect(
-      screen.getByRole('heading', { level: 2, name: 'Shopping Categories' })
+      screen.getByRole('heading', { level: 3, name: 'Shopping Categories' })
     ).toBeInTheDocument();
   });
 
